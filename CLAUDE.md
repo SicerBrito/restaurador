@@ -2,6 +2,8 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+Especificaciones: `docs/specs/<tema>.md` (la carpeta se crea con la primera), escritas y seguidas con la skill `spec`.
+
 ## What this is
 
 `restaurador` is a local photo tool that removes overlaid text from an image and reconstructs what was underneath. It produces **three versions** to compare — classic algorithm (FSR), AI (LaMa), and an adjustable blend — with a live slider in the GUI. Everything runs locally; images never leave the machine. Code, comments, docstrings, and UI strings are in Spanish — match that language when editing.
